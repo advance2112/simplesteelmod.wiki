@@ -1,5 +1,3 @@
-This mod adds a single item: Boiled Egg
-
 # Misc Items
 ### Steel Ingot
 * [Recipe]()
@@ -13,37 +11,46 @@ This mod adds a single item: Boiled Egg
 # Tools
 ### Steel Sword
 * [Recipe]()
+* STATS
 * Item image: ![]
 
 ### Steel Shovel
 * [Recipe]()
+* STATS
 * Item image: ![]
 
 ### Steel Pickaxe
 * [Recipe]()
+* STATS
 * Item image: ![]
 
 ### Steel Axe
 * [Recipe]()
+* STATS
 * Item image: ![]
 
 ### Steel Hoe
 * [Recipe]()
+* STATS
 * Item image: ![]
 
 # Armor
 ### Steel Helmet
 * [Recipe]()
+* STATS
 * Item image: ![]
 
 ### Steel Chestplate
 * [Recipe]()
+* STATS
 * Item image: ![]
 
 ### Steel Leggings
 * [Recipe]()
+* STATS
 * Item image: ![]
 
 ### Steel Boots
 * [Recipe]()
+* STATS
 * Item image: ![]
